@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Operaciones con Vectores</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Operaciones entre Vectores</h2>
+
+    <h4>Vector A</h4>
+    <input type="number" id="a1" placeholder="A₁">
+    <input type="number" id="a2" placeholder="A₂">
+    <input type="number" id="a3" placeholder="A₃">
+
+    <h4>Vector B</h4>
+    <input type="number" id="b1" placeholder="B₁">
+    <input type="number" id="b2" placeholder="B₂">
+    <input type="number" id="b3" placeholder="B₃">
+
+    <select id="operacion">
+      <option value="suma">Suma (A + B)</option>
+      <option value="resta">Resta (A - B)</option>
+      <option value="punto">Producto punto</option>
+      <option value="cruz">Producto cruz</option>
+    </select>
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
